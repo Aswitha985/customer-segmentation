@@ -1,0 +1,161 @@
+customer_id,age,annual_income_k,spending_score,visit_frequency,cluster_id,segment
+1,36,70,53,9,1,Medium-Value (Regular Shoppers)
+2,34,61,59,9,1,Medium-Value (Regular Shoppers)
+3,46,79,26,3,0,Occasional Buyers
+4,32,61,49,8,1,Medium-Value (Regular Shoppers)
+5,55,89,16,1,0,Occasional Buyers
+6,32,92,76,12,3,High-Value (High-Spenders)
+7,45,99,75,15,3,High-Value (High-Spenders)
+8,34,56,60,10,1,Medium-Value (Regular Shoppers)
+9,38,80,21,4,0,Occasional Buyers
+10,58,107,24,4,0,Occasional Buyers
+11,53,55,46,9,1,Medium-Value (Regular Shoppers)
+12,23,25,31,6,2,Low-Value (Budget-Shoppers)
+13,46,98,98,11,3,High-Value (High-Spenders)
+14,29,32,46,8,2,Low-Value (Budget-Shoppers)
+15,54,98,8,3,0,Occasional Buyers
+16,38,66,51,6,1,Medium-Value (Regular Shoppers)
+17,49,25,26,7,2,Low-Value (Budget-Shoppers)
+18,51,59,57,9,1,Medium-Value (Regular Shoppers)
+19,27,39,40,6,2,Low-Value (Budget-Shoppers)
+20,63,99,28,2,0,Occasional Buyers
+21,40,31,45,9,2,Low-Value (Budget-Shoppers)
+22,56,88,20,3,0,Occasional Buyers
+23,38,50,45,8,1,Medium-Value (Regular Shoppers)
+24,58,78,23,4,0,Occasional Buyers
+25,46,95,94,12,3,High-Value (High-Spenders)
+26,46,112,96,15,3,High-Value (High-Spenders)
+27,37,95,74,14,3,High-Value (High-Spenders)
+28,59,76,22,3,0,Occasional Buyers
+29,23,37,22,9,2,Low-Value (Budget-Shoppers)
+30,64,97,21,1,0,Occasional Buyers
+31,19,21,22,9,2,Low-Value (Budget-Shoppers)
+32,45,73,47,7,1,Medium-Value (Regular Shoppers)
+33,37,114,17,3,0,Occasional Buyers
+34,51,20,47,5,2,Low-Value (Budget-Shoppers)
+35,34,30,23,8,2,Low-Value (Budget-Shoppers)
+36,30,49,56,11,1,Medium-Value (Regular Shoppers)
+37,51,26,24,6,2,Low-Value (Budget-Shoppers)
+38,38,37,45,9,2,Low-Value (Budget-Shoppers)
+39,55,103,8,3,0,Occasional Buyers
+40,55,52,50,8,1,Medium-Value (Regular Shoppers)
+41,30,101,83,14,3,High-Value (High-Spenders)
+42,62,75,20,2,0,Occasional Buyers
+43,44,82,84,17,3,High-Value (High-Spenders)
+44,26,124,86,12,3,High-Value (High-Spenders)
+45,19,32,39,8,2,Low-Value (Budget-Shoppers)
+46,24,50,68,7,1,Medium-Value (Regular Shoppers)
+47,43,55,45,7,1,Medium-Value (Regular Shoppers)
+48,48,115,85,17,3,High-Value (High-Spenders)
+49,56,51,64,8,1,Medium-Value (Regular Shoppers)
+50,36,51,47,11,1,Medium-Value (Regular Shoppers)
+51,48,28,44,4,2,Low-Value (Budget-Shoppers)
+52,48,81,21,3,0,Occasional Buyers
+53,25,29,44,8,2,Low-Value (Budget-Shoppers)
+54,47,62,60,9,1,Medium-Value (Regular Shoppers)
+55,45,109,84,18,3,High-Value (High-Spenders)
+56,53,71,45,11,1,Medium-Value (Regular Shoppers)
+57,45,85,72,15,3,High-Value (High-Spenders)
+58,24,31,41,8,2,Low-Value (Budget-Shoppers)
+59,52,114,18,4,0,Occasional Buyers
+60,57,82,13,4,0,Occasional Buyers
+61,27,91,79,11,3,High-Value (High-Spenders)
+62,32,80,97,16,3,High-Value (High-Spenders)
+63,54,99,20,2,0,Occasional Buyers
+64,46,70,21,1,0,Occasional Buyers
+65,38,29,48,4,2,Low-Value (Budget-Shoppers)
+66,36,19,20,6,2,Low-Value (Budget-Shoppers)
+67,34,83,79,12,3,High-Value (High-Spenders)
+68,38,88,86,11,3,High-Value (High-Spenders)
+69,27,49,62,9,1,Medium-Value (Regular Shoppers)
+70,47,35,42,7,2,Low-Value (Budget-Shoppers)
+71,35,84,74,17,3,High-Value (High-Spenders)
+72,28,26,29,8,2,Low-Value (Budget-Shoppers)
+73,51,54,61,11,1,Medium-Value (Regular Shoppers)
+74,47,90,28,4,0,Occasional Buyers
+75,48,48,56,8,1,Medium-Value (Regular Shoppers)
+76,22,20,40,7,2,Low-Value (Budget-Shoppers)
+77,48,100,28,3,0,Occasional Buyers
+78,53,57,57,11,1,Medium-Value (Regular Shoppers)
+79,45,117,83,14,3,High-Value (High-Spenders)
+80,48,124,80,13,3,High-Value (High-Spenders)
+81,30,107,84,15,3,High-Value (High-Spenders)
+82,25,20,37,5,2,Low-Value (Budget-Shoppers)
+83,39,109,8,1,0,Occasional Buyers
+84,58,49,67,8,1,Medium-Value (Regular Shoppers)
+85,42,77,8,1,0,Occasional Buyers
+86,28,72,61,7,1,Medium-Value (Regular Shoppers)
+87,25,30,47,4,2,Low-Value (Budget-Shoppers)
+88,55,54,61,7,1,Medium-Value (Regular Shoppers)
+89,29,94,76,14,3,High-Value (High-Spenders)
+90,37,60,45,7,1,Medium-Value (Regular Shoppers)
+91,47,82,73,14,3,High-Value (High-Spenders)
+92,52,28,28,5,2,Low-Value (Budget-Shoppers)
+93,45,18,25,9,2,Low-Value (Budget-Shoppers)
+94,37,95,86,16,3,High-Value (High-Spenders)
+95,36,92,76,18,3,High-Value (High-Spenders)
+96,44,118,77,14,3,High-Value (High-Spenders)
+97,56,64,49,6,1,Medium-Value (Regular Shoppers)
+98,64,89,8,1,0,Occasional Buyers
+99,43,123,82,14,3,High-Value (High-Spenders)
+100,27,81,75,13,3,High-Value (High-Spenders)
+101,43,105,73,11,3,High-Value (High-Spenders)
+102,59,94,28,2,0,Occasional Buyers
+103,42,90,94,17,3,High-Value (High-Spenders)
+104,34,26,25,9,2,Low-Value (Budget-Shoppers)
+105,33,103,15,1,0,Occasional Buyers
+106,35,95,76,14,3,High-Value (High-Spenders)
+107,63,102,14,3,0,Occasional Buyers
+108,48,113,89,15,3,High-Value (High-Spenders)
+109,55,48,47,8,1,Medium-Value (Regular Shoppers)
+110,34,94,21,3,0,Occasional Buyers
+111,46,83,28,3,0,Occasional Buyers
+112,52,18,41,8,2,Low-Value (Budget-Shoppers)
+113,46,125,89,12,3,High-Value (High-Spenders)
+114,54,55,59,9,1,Medium-Value (Regular Shoppers)
+115,28,100,83,15,3,High-Value (High-Spenders)
+116,41,107,26,3,0,Occasional Buyers
+117,45,98,27,1,0,Occasional Buyers
+118,31,55,51,6,1,Medium-Value (Regular Shoppers)
+119,28,35,21,6,2,Low-Value (Budget-Shoppers)
+120,38,39,23,5,2,Low-Value (Budget-Shoppers)
+121,42,78,93,12,3,High-Value (High-Spenders)
+122,32,69,59,10,1,Medium-Value (Regular Shoppers)
+123,34,23,45,5,2,Low-Value (Budget-Shoppers)
+124,57,72,18,3,0,Occasional Buyers
+125,57,48,63,8,1,Medium-Value (Regular Shoppers)
+126,56,67,50,7,1,Medium-Value (Regular Shoppers)
+127,28,64,51,8,1,Medium-Value (Regular Shoppers)
+128,45,48,62,10,1,Medium-Value (Regular Shoppers)
+129,34,36,39,4,2,Low-Value (Budget-Shoppers)
+130,35,21,48,4,2,Low-Value (Budget-Shoppers)
+131,36,54,61,9,1,Medium-Value (Regular Shoppers)
+132,37,83,89,15,3,High-Value (High-Spenders)
+133,29,50,67,9,1,Medium-Value (Regular Shoppers)
+134,41,27,46,5,2,Low-Value (Budget-Shoppers)
+135,44,107,88,15,3,High-Value (High-Spenders)
+136,41,24,41,5,2,Low-Value (Budget-Shoppers)
+137,45,122,89,14,3,High-Value (High-Spenders)
+138,44,92,12,2,0,Occasional Buyers
+139,35,34,35,6,2,Low-Value (Budget-Shoppers)
+140,32,106,90,15,3,High-Value (High-Spenders)
+141,59,96,22,2,0,Occasional Buyers
+142,45,88,97,17,3,High-Value (High-Spenders)
+143,33,18,41,5,2,Low-Value (Budget-Shoppers)
+144,47,72,49,10,1,Medium-Value (Regular Shoppers)
+145,27,38,28,5,2,Low-Value (Budget-Shoppers)
+146,39,25,28,7,2,Low-Value (Budget-Shoppers)
+147,43,94,20,1,0,Occasional Buyers
+148,25,88,94,17,3,High-Value (High-Spenders)
+149,47,96,10,3,0,Occasional Buyers
+150,45,37,43,5,2,Low-Value (Budget-Shoppers)
+151,30,49,64,10,1,Medium-Value (Regular Shoppers)
+152,45,85,18,3,0,Occasional Buyers
+153,32,74,27,4,0,Occasional Buyers
+154,28,70,64,6,1,Medium-Value (Regular Shoppers)
+155,64,73,12,2,0,Occasional Buyers
+156,35,83,17,2,0,Occasional Buyers
+157,62,98,13,1,0,Occasional Buyers
+158,28,31,24,4,2,Low-Value (Budget-Shoppers)
+159,32,40,30,5,2,Low-Value (Budget-Shoppers)
+160,37,49,62,11,1,Medium-Value (Regular Shoppers)
